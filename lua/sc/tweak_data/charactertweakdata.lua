@@ -4643,7 +4643,11 @@ function CharacterTweakData:_init_weekend_vanilla(presets)
 	self.weekend_vanilla.HEALTH_INIT = 16.8
 	self.weekend_vanilla.headshot_dmg_mul = 2.85
 	self.weekend_vanilla.move_speed = presets.move_speed.very_fast_plus
-	self.weekend_vanilla.custom_voicework = "swat_pd3"
+	if self:get_ai_group_type() == "federales" then
+		self.weekend_vanilla.custom_voicework = "bravo_mex"	-- temp
+	else
+		self.weekend_vanilla.custom_voicework = "swat_pd3"
+	end
 	table.insert(self._enemy_list, "weekend_vanilla")
 end
 
@@ -4655,7 +4659,11 @@ function CharacterTweakData:_init_weekend_vanilla_heavy(presets)
 	self.weekend_vanilla_heavy.headshot_dmg_mul = 1.8
 	self.weekend_vanilla_heavy.can_throw_frag = true
 	self.weekend_vanilla_heavy.move_speed = presets.move_speed.normal
-	self.weekend_vanilla_heavy.custom_voicework = "bravo_heavy"
+	if self:get_ai_group_type() == "federales" then
+		self.weekend_vanilla_heavy.custom_voicework = "bravo_mex"	-- temp
+	else
+		self.weekend_vanilla_heavy.custom_voicework = "bravo_heavy"
+	end
 	self.weekend_vanilla_heavy.surrender = presets.surrender.bravo_hard
 	table.insert(self._enemy_list, "weekend_vanilla_heavy")
 
@@ -20303,11 +20311,11 @@ function CharacterTweakData.character_map(...)
 				"ene_policia_02",
 				"ene_policia_03",
 				"ene_policia_04",
-				"ene_policia_sgt", --(❌)
+				"ene_policia_sgt",
 				"ene_fbi_1",
 				"ene_fbi_2",
 				"ene_fbi_3",
-				"ene_fbi_4", --(❌)
+				"ene_fbi_4",
 				"ene_grenadier_1",
 				"ene_bex_security_01",
 				"ene_bex_security_02",
@@ -20324,8 +20332,11 @@ function CharacterTweakData.character_map(...)
 				"civ_male_mariachi_02",
 				"civ_male_mariachi_03",
 				"civ_male_mariachi_04",
-				"ene_deathvox_fbi_heavyswat", --(❌)
-				"ene_policia_wildcard" --(❌)
+				"ene_deathvox_fbi_heavyswat",
+				"ene_policia_wildcard",
+				"ene_marina_light",
+				"ene_marina_mfr",
+				"ene_marina_medic"
 			}
 		}
 	--fully custom

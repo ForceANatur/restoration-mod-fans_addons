@@ -834,6 +834,18 @@
 	<texture			path="units/pd2_mod_halloween/characters/ene_heavymedic_1/heavymedic_body_df"/>
 	<texture			path="units/pd2_mod_halloween/characters/ene_heavymedic_1/gasmask_df"/>
 	<texture			path="units/pd2_mod_halloween/characters/ene_heavymedic_1/sam_head_df"/>
+
+	<!--Zombie Mememen/Big Dave-->
+	<object				path="units/pd2_mod_dave/characters/ene_dave_hvh/ene_dave_hvh" force="false"/>
+	<cooked_physics		path="units/pd2_mod_dave/characters/ene_dave_hvh/ene_dave_hvh" force="false"/>
+	<model				path="units/pd2_mod_dave/characters/ene_dave_hvh/ene_dave_hvh" force="false"/>
+	<unit				path="units/pd2_mod_dave/characters/ene_dave_hvh/ene_dave_hvh" force="false" load="true"/>
+	<material_config	path="units/pd2_mod_dave/characters/ene_dave_hvh/ene_dave_hvh" force="false"/>
+	<material_config	path="units/pd2_mod_dave/characters/ene_dave_hvh/ene_dave_hvh_contour" force="false"/>
+	<unit				path="units/pd2_mod_dave/characters/ene_dave_hvh/ene_dave_hvh_husk" force="false" load="true"/> 
+	<texture			path="units/pd2_mod_dave/characters/ene_dave_hvh/taser_body_df"/>
+	<texture			path="units/pd2_mod_dave/characters/ene_dave_hvh/heads_atlas_df"/>
+	<texture			path="units/pd2_mod_dave/characters/ene_dave_hvh/helmets_heavy_taser_atlas_df"/>
 	<!--ZOMBIES END HERE-->
 
 	<!--MURKYWATER GO HERE-->
@@ -993,6 +1005,37 @@
 	<texture			path="units/pd2_dlc_bex/characters/ene_deathvox_fbi_heavyswat/heads_atlas_df" force="false"/>
 	<texture			path="units/pd2_dlc_bex/characters/ene_deathvox_fbi_heavyswat/helmets_atlas_df" force="false"/>
 	<texture			path="units/pd2_dlc_bex/characters/ene_deathvox_fbi_heavyswat/spook_heavy_df" force="false"/>
+
+	<!--Marina Bravo Units-->
+	<object				path="units/pd2_dlc_bex/characters/ene_marina_light/ene_marina_light" force="false"/>
+	<cooked_physics		path="units/pd2_dlc_bex/characters/ene_marina_light/ene_marina_light" force="false"/>
+	<model				path="units/pd2_dlc_bex/characters/ene_marina_light/ene_marina_light" force="false"/>
+	<unit				path="units/pd2_dlc_bex/characters/ene_marina_light/ene_marina_light" force="false" load="true"/>
+	<material_config	path="units/pd2_dlc_bex/characters/ene_marina_light/ene_marina_light" force="false"/>
+	<material_config	path="units/pd2_dlc_bex/characters/ene_marina_light/ene_marina_light_contour" force="false"/>
+	<unit				path="units/pd2_dlc_bex/characters/ene_marina_light/ene_marina_light_husk" force="false" load="true"/>
+
+	<object				path="units/pd2_dlc_bex/characters/ene_marina_mfr/ene_marina_mfr" force="false"/>
+	<cooked_physics		path="units/pd2_dlc_bex/characters/ene_marina_mfr/ene_marina_mfr" force="false"/>
+	<model				path="units/pd2_dlc_bex/characters/ene_marina_mfr/ene_marina_mfr" force="false"/>
+	<unit				path="units/pd2_dlc_bex/characters/ene_marina_mfr/ene_marina_mfr" force="false" load="true"/>
+	<material_config	path="units/pd2_dlc_bex/characters/ene_marina_mfr/ene_marina_mfr" force="false"/>
+	<material_config	path="units/pd2_dlc_bex/characters/ene_marina_mfr/ene_marina_mfr_contour" force="false"/>
+	<unit				path="units/pd2_dlc_bex/characters/ene_marina_mfr/ene_marina_mfr_husk" force="false" load="true"/>
+
+	<object				path="units/pd2_dlc_bex/characters/ene_marina_medic/ene_marina_medic" force="false"/>
+	<cooked_physics		path="units/pd2_dlc_bex/characters/ene_marina_medic/ene_marina_medic" force="false"/>
+	<model				path="units/pd2_dlc_bex/characters/ene_marina_medic/ene_marina_medic" force="false"/>
+	<unit				path="units/pd2_dlc_bex/characters/ene_marina_medic/ene_marina_medic" force="false" load="true"/>
+	<material_config	path="units/pd2_dlc_bex/characters/ene_marina_medic/ene_marina_medic" force="false"/>
+	<material_config	path="units/pd2_dlc_bex/characters/ene_marina_medic/ene_marina_medic_contour" force="false"/>
+	<unit				path="units/pd2_dlc_bex/characters/ene_marina_medic/ene_marina_medic_husk" force="false" load="true"/>
+
+	<texture			path="units/pd2_dlc_bex/characters/shared_textures/sjnp_marina_atlas_d" force="false"/>
+	<texture			path="units/pd2_dlc_bex/characters/shared_textures/sjnp_marina_atlas_n" force="false"/>
+
+	<texture			path="units/pd2_dlc_bex/characters/ene_marina_medic/sjnp_marina_medic_d" force="false"/>
+	<texture			path="units/pd2_dlc_bex/characters/ene_marina_medic/sjnp_marina_medic_n" force="false"/>
 	<!--MEXICO END HERE-->
 
 	<!--CRUEL TRANCE GO HERE-->

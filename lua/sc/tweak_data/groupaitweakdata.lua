@@ -4270,15 +4270,15 @@ function GroupAITweakData:_init_unit_categories(difficulty_index)
 					Idstring("units/pd2_mod_halloween/characters/ene_city_swat_1/ene_city_swat_1"),
 					Idstring("units/pd2_mod_halloween/characters/ene_city_swat_1/ene_city_swat_1"),
 					Idstring("units/pd2_mod_halloween/characters/ene_city_swat_1/ene_city_swat_1"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"),
+					Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"),
+					Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"),
+					Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"),
+					Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"),
+					Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"),
+					Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"),
+					Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"),
+					Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"),
+					Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"),
 					Idstring("units/pd2_mod_halloween/characters/ene_skele_swat/ene_skele_swat"),
 					Idstring("units/pd2_mod_halloween/characters/ene_skele_swat/ene_skele_swat"),
 					Idstring("units/pd2_mod_halloween/characters/ene_skele_swat/ene_skele_swat")
@@ -4416,8 +4416,8 @@ function GroupAITweakData:_init_unit_categories(difficulty_index)
 				zombie = {
 					Idstring("units/pd2_mod_halloween/characters/ene_zeal_city_1/ene_zeal_city_1"),
 					Idstring("units/pd2_mod_halloween/characters/ene_zeal_city_1/ene_zeal_city_1"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_zeal_swat/ene_zeal_swat"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_zeal_swat/ene_zeal_swat"),
+					Idstring("units/pd2_dlc_hvh/characters/ene_zeal_swat/ene_zeal_swat"),
+					Idstring("units/pd2_dlc_hvh/characters/ene_zeal_swat/ene_zeal_swat"),
 					Idstring("units/pd2_mod_halloween/characters/ene_skele_swat/ene_skele_swat")
 				},
 				murkywater = {
@@ -5124,10 +5124,10 @@ function GroupAITweakData:_init_unit_categories(difficulty_index)
 					Idstring("units/pd2_mod_halloween/characters/ene_city_swat_3/ene_city_swat_3"),
 					Idstring("units/pd2_mod_halloween/characters/ene_city_swat_2/ene_city_swat_2"),
 					Idstring("units/pd2_mod_halloween/characters/ene_city_swat_3/ene_city_swat_3"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_2/ene_city_swat_2"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_2/ene_city_swat_2"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_3/ene_city_swat_3"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_3/ene_city_swat_3"),			
+					Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_2/ene_city_swat_2"),
+					Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_2/ene_city_swat_2"),
+					Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_3/ene_city_swat_3"),
+					Idstring("units/pd2_dlc_hvh/characters/ene_city_swat_3/ene_city_swat_3"),			
 					Idstring("units/pd2_mod_halloween/characters/ene_skele_swat_2/ene_skele_swat_2"),
 					Idstring("units/pd2_mod_halloween/characters/ene_skele_swat_2/ene_skele_swat_2")
 				},
@@ -5221,9 +5221,9 @@ function GroupAITweakData:_init_unit_categories(difficulty_index)
 					Idstring("units/pd2_mod_halloween/characters/ene_zeal_city_2/ene_zeal_city_2"),
 					Idstring("units/pd2_mod_halloween/characters/ene_zeal_city_3/ene_zeal_city_3"),
 					Idstring("units/pd2_mod_halloween/characters/ene_zeal_city_2/ene_zeal_city_2"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_zeal_swat_2/ene_zeal_swat_2"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_zeal_swat_2/ene_zeal_swat_2"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_zeal_swat_2/ene_zeal_swat_2"),					
+					Idstring("units/pd2_dlc_hvh/characters/ene_zeal_swat_2/ene_zeal_swat_2"),
+					Idstring("units/pd2_dlc_hvh/characters/ene_zeal_swat_2/ene_zeal_swat_2"),
+					Idstring("units/pd2_dlc_hvh/characters/ene_zeal_swat_2/ene_zeal_swat_2"),					
 					Idstring("units/pd2_mod_halloween/characters/ene_skele_swat_2/ene_skele_swat_2"),
 					Idstring("units/pd2_mod_halloween/characters/ene_skele_swat_2/ene_skele_swat_2")
 				},
@@ -5377,7 +5377,7 @@ function GroupAITweakData:_init_unit_categories(difficulty_index)
 				},
 				zombie = {
 					Idstring("units/pd2_mod_halloween/characters/ene_city_heavy_g36/ene_city_heavy_g36"),
-				--	Idstring("units/pd2_dlc_hvh/characters/ene_city_heavy_g36/ene_city_heavy_g36")
+					Idstring("units/pd2_dlc_hvh/characters/ene_city_heavy_g36/ene_city_heavy_g36")
 				},
 				murkywater = {
 					Idstring("units/pd2_mod_sharks/characters/ene_fbi_heavy_1/ene_fbi_heavy_1"),

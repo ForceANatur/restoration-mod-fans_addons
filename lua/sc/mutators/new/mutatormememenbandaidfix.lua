@@ -32,11 +32,14 @@ function MutatorMemezMalware:setup(data)
 
 	local unit_types_boom = tweak_data.group_ai.unit_categories.boom_M4203.unit_types
 
+	local unit_types_wildcard = tweak_data.group_ai.unit_categories.wildcard.unit_types
+
 	local mememan_mini = Idstring("units/payday2/characters/ene_mememan_1/ene_mememan_1")
 	local mememan_shield = Idstring("units/payday2/characters/ene_mememan_2/ene_mememan_2")
 	local mememan_sniper = Idstring("units/payday2/characters/ene_mememan_3/ene_mememan_3")
 	local mememan_dodge = Idstring("units/payday2/characters/ene_mememan_4/ene_mememan_4")
 	local mememan_boom = Idstring("units/payday2/characters/ene_mememan_5_kamikaze/ene_mememan_5_kamikaze")
+	local big_dave = Idstring("units/pd2_mod_dave/characters/ene_big_dave/ene_big_dave")
 
 	table.insert(unit_types.america, mememan_mini)
 	table.insert(unit_types.russia, mememan_mini)
@@ -118,4 +121,13 @@ function MutatorMemezMalware:setup(data)
 	table.insert(unit_types_boom.nypd, mememan_boom)
 	table.insert(unit_types_boom.lapd, mememan_boom)
 	table.insert(unit_types_boom.fbi, mememan_boom)
+
+	table.insert(unit_types_wildcard.america, big_dave)
+	table.insert(unit_types_wildcard.russia, big_dave)
+	table.insert(unit_types_wildcard.zombie, Idstring("units/pd2_mod_dave/characters/ene_dave_hvh/ene_dave_hvh"))
+	table.insert(unit_types_wildcard.federales, big_dave)
+	table.insert(unit_types_wildcard.murkywater, big_dave)
+	table.insert(unit_types_wildcard.nypd, big_dave)
+	table.insert(unit_types_wildcard.lapd, big_dave)
+	table.insert(unit_types_wildcard.fbi, big_dave)
 end

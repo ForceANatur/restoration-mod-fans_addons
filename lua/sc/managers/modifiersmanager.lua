@@ -332,6 +332,19 @@ local replacement_table = {
 	["units/payday2/characters/ene_medic_r870/ene_medic_r870"] = "units/pd2_mod_ng/characters/ene_ntl_medic/ene_ntl_medic",
 	["units/pd2_dlc_gitgud/characters/ene_zeal_medic/ene_zeal_medic"] = "units/pd2_mod_ng/characters/ene_ntl_medic/ene_ntl_medic",
 
+	-- Federales
+	["units/pd2_dlc_bex/characters/ene_swat_policia_federale_fbi/ene_swat_policia_federale_fbi"] = "units/pd2_dlc_bex/characters/ene_marina_light/ene_marina_light",
+	["units/pd2_dlc_bex/characters/ene_swat_policia_federale_city/ene_swat_policia_federale_city"] = "units/pd2_dlc_bex/characters/ene_marina_light/ene_marina_light",
+	["units/pd2_dlc_bex/characters/ene_swat_policia_federale_fbi_r870/ene_swat_policia_federale_fbi_r870"] = "units/pd2_dlc_bex/characters/ene_marina_light/ene_marina_light",
+	["units/pd2_dlc_bex/characters/ene_swat_policia_federale_city_r870/ene_swat_policia_federale_city_r870"] = "units/pd2_dlc_bex/characters/ene_marina_light/ene_marina_light",
+
+	["units/pd2_dlc_bex/characters/ene_swat_heavy_policia_federale_fbi_g36/ene_swat_heavy_policia_federale_fbi_g36"] = "units/pd2_dlc_bex/characters/ene_marina_mfr/ene_marina_mfr",
+	["units/pd2_dlc_bex/characters/ene_swat_heavy_policia_federale_fbi_r870/ene_swat_heavy_policia_federale_fbi_r870"] = "units/pd2_dlc_bex/characters/ene_marina_mfr/ene_marina_mfr",
+	["units/pd2_dlc_bex/characters/ene_swat_heavy_policia_federale_g36/ene_swat_heavy_policia_federale_g36"] = "units/pd2_dlc_bex/characters/ene_marina_mfr/ene_marina_mfr",
+
+	["units/pd2_dlc_bex/characters/ene_swat_medic_policia_federale/ene_swat_medic_policia_federale"] = "units/pd2_dlc_bex/characters/ene_marina_medic/ene_marina_medic",
+	["units/pd2_dlc_bex/characters/ene_swat_medic_policia_federale_r870/ene_swat_medic_policia_federale_r870"] = "units/pd2_dlc_bex/characters/ene_marina_medic/ene_marina_medic",
+
 	--Zombie Units
 	["units/pd2_dlc_hvh/characters/ene_fbi_swat_hvh_1/ene_fbi_swat_hvh_1"] = "units/pd2_mod_ngvh/characters/ene_ntl_swat_1/ene_ntl_swat_1",
 	["units/pd2_dlc_hvh/characters/ene_city_swat_1/ene_city_swat_1"] = "units/pd2_mod_ngvh/characters/ene_ntl_swat_1/ene_ntl_swat_1",

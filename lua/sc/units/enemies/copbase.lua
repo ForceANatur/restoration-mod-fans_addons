@@ -1671,6 +1671,10 @@ local bravo_heavy = {
 	rifle_heavy = {
 		"bravo_rifle",
 		"g3a3_npc"
+	},
+	rifle_heavy_bex = {
+		"hk33_bravo",
+		"g3a3_npc"
 	}
 }
 local cruel_zeal = {
@@ -1843,6 +1847,7 @@ local weapon_mapping = {
 -- Bravo Heavy
 	[("units/pd2_mod_ng/characters/ene_ntl_heavyswat/ene_ntl_heavyswat"):key{}] = bravo_heavy.rifle_heavy,
 	[("units/pd2_mod_ngvh/characters/ene_ntl_heavyswat/ene_ntl_heavyswat"):key{}] = bravo_heavy.rifle_heavy,
+	[("units/pd2_dlc_bex/characters/ene_marina_mfr/ene_marina_mfr"):key{}] = bravo_heavy.rifle_heavy_bex,
 -- Cruel Trance ZEAL
 	[("units/pd2_mod_cruel/characters/ene_zeal_swat/ene_zeal_swat"):key{}] = cruel_zeal.zeal_light,
 	[("units/pd2_mod_cruel/characters/ene_zeal_swat_2/ene_zeal_swat_2"):key{}] = cruel_zeal.zeal_light_shotgun,
