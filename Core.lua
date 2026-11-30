@@ -88,7 +88,7 @@ function restoration:Init()
 		ttr_yct_lvl = restoration.captain_types.winter, --Triad Takedown Remastered
 		tj_af22_kitteh_level = restoration.captain_types.winter, --The Greatest Bank Of All time
 		bookmakers_office = restoration.captain_types.winter, --Bookmaker's Office
-		tRain_returns = restoration.captain_types.winter, --wip rant-man heist
+		tRain_returns = restoration.captain_types.winter, --Train Heist Encore
 		constantine_policestation_lvl = restoration.captain_types.winter, --Constantine Scores (precinct raid)
 		battlearena = restoration.captain_types.winter, --Five-G
 		tonisl1 = restoration.captain_types.winter, --Grand Harvest
