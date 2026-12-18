@@ -65,19 +65,19 @@ function MutatorsManager:init()
 		MutatorUMP4U2:new(self),
 		MutatorPiggyBulldozer:new(self),
 		MutatorMemezMalware:new(self),
+		MutatorHeavyMedics:new(self),
+		MutatorRocketGrunts:new(self),
+		MutatorHeavyFBITitans:new(self),
 		-- anything under here is ❌
 --[[	MutatorOopsAllSpecials:new(self),
 		MutatorSnipersAndSnipers:new(self),
 		MutatorMoreSpecials:new(self),
 		MutatorHighNoon:new(self),
-		MutatorHeavyMedics:new(self),
-		MutatorRocketGrunts:new(self),
 		MutatorSWOLENBOYS:new(self),
 		MutatorDeathvoxMedics:new(self),
 		MutatorSafehouseNightmareHell:new(self),
 		MutatorFragDozers:new(self),
 		MutatorAdvancedTraining:new(self),
-		MutatorHeavyFBITitans:new(self)
 		]]--
 	}
 	self._active_mutators = {}

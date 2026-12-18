@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<unit type="wpn" slot="13">
+	<object file="units/vanilla/weapons/wpn_npc_ger_k98/wpn_npc_ger_k98_sniper" />
+	<dependencies>
+		<depends_on effect="effects/vanilla/weapons/rifle/muzzleflash_3dp" />
+		<depends_on effect="effects/vanilla/weapons/wpn_sniper_trail_001"/>
+	<depends_on effect="effects/vanilla/flares/sniper_glare" />
+	</dependencies>
+	<extensions>
+		<extension name="unit_data" class="ScriptUnitData" />
+		<extension name="damage" class="UnitDamage" />
+		<extension name="base" class="NPCSniperRifleBase" >
+			<var name="name_id" value="sniper_kar98_npc" />
+		</extension>
+	</extensions>	
+	<sounds>
+		<soundsource name="root" source="rp_wpn_third_snp_mk98" />
+		<default_soundsource source="rp_wpn_third_snp_mk98" />
+	</sounds>
+</unit>

@@ -67,6 +67,8 @@ local prefix_lookup_for_humans = {
 		-- Vanilla units
 		"units/pd2_dlc_gitgud/characters/ene_zeal_swat/ene_zeal_swat",
 		"units/pd2_dlc_gitgud/characters/ene_zeal_swat_heavy/ene_zeal_swat_heavy",
+		-- Fork Units
+		"units/pd2_dlc_vip/characters/ene_fbi_titan_1/ene_fbi_titan_1"
 	},
 	american_cop_list = {
 		func = function(self, nr_variations)

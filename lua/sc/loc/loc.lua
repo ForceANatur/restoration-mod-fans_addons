@@ -5133,6 +5133,7 @@ Hooks:Add("LocalizationManagerPostInit", "SC_Localization_Weapons_Eng", function
 				["bm_melee_erica_info"] = "#{stats_negative}#You will never be a Caber Knight.##\n\nFully charged hits against living enemies have a #{skill_color}#100%## chance to explode dealing #{risk}#720## damage in a #{skill_color}#5## meter radius from the point of impact.\n\n#{important_1}#The explosion deals self-damage.##",
 				["bm_melee_bonk_info"] = "#{risk}#STOUT SHAKO FOR 2 REFINED##",
 				["bm_melee_funder_strike_info"] = "#{skill_color}#\"Pick up that can.\"##\n#{important_1}#\"No Fuck Off.\"##\n\nJerry rigged shock baton that stuns targets on touch.\n\n#{skill_color}#Electrocutes on impact,## stunning most enemies; a fully charged strike is needed to stun special and elite enemies.\n#{important_1}#Titan-Shields, Titan-Tasers, Titan-Bulldozers and Captains are immune to its stunning effects.##",
+				["menu_show_of_force_sc"] = "Christmas Movie",
 			})
 		end
 
@@ -5744,6 +5745,18 @@ Hooks:Add("LocalizationManagerPostInit", "SC_Localization_Skills_Eng", function(
 		["mutator_fragdozers"] = "Frag Bulldozers",
 		["mutator_fragdozers_desc"] = "Bulldozers with M32s. Run.",
 		["mutator_fragdozers_longdesc"] = "Just don't.",
+
+		["MutatorHeavyMedics"] = "Affordable Healthcare",
+		["MutatorHeavyMedics_desc"] = "Medics with a 25% of a Heavy Medic.",
+		["MutatorHeavyMedics_longdesc"] = "Whenever a Medic of any variety spawns, there is a 25% chance that it will be replaced with a more beefy Heavy Medic.",
+
+		["mutator_rocketgunts"] = "RPG Grunts",
+		["mutator_rocketgunts_desc"] = "RPG Grunts from Meltdown. Suffer",
+		["mutator_rocketgunts_longdesc"] = "RPG Grunts from the Meltdown heist have a chance to spawn. They have a chance to replace a Titan Sniper.\n\nNote: This mutator does nothing if Titan Snipers can not spawn.",
+
+		["MutatorHeavyFBITitans"] = "Somewhat Better Response",
+		["MutatorHeavyFBITitans_desc"] = "Heavy ASU units are added to the spawn pool.",
+		["MutatorHeavyFBITitans_longdesc"] = "Whenever an ASU spawns, there is a 50% chance that it will be replaced with it's heavy variant.",
 
 		--Crime Spree mutators
 		["mutator_cloakercuff"] = "Conjurer",

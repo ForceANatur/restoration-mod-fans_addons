@@ -904,7 +904,7 @@ function CharacterTweakData:_init_swat(presets)
 	    self.hrt_titan.speech_prefix_p1 = "gaming"
 	    self.hrt_titan.speech_prefix_p2 = nil
 	    self.hrt_titan.speech_prefix_count = nil
-	end	
+	end
 	self.hrt_titan.static_dodge_preset = true
 	self.hrt_titan.static_weapon_preset = true
 	self.hrt_titan.heal_cooldown = 1.875
@@ -921,12 +921,19 @@ function CharacterTweakData:_init_swat(presets)
 	self.hrt_titan.headshot_dmg_mul = 1.9
 	self.hrt_titan_heavy.heal_cooldown = 2
 	self.hrt_titan_heavy.move_speed = presets.move_speed.normal
-	if self:get_ai_group_type() == "russia" or self:get_ai_group_type() == "federales" then
-		self.hrt_titan_heavy.custom_voicework = "asu_ru_heavy"
-	elseif self:get_ai_group_type() == "zombie" then
+	if self:get_ai_group_type() == "zombie" then
+		self.hrt_titan.speech_prefix_p1 = "gaming"
+		self.hrt_titan.speech_prefix_p2 = nil
+		self.hrt_titan.speech_prefix_count = nil
+	else
+		self.hrt_titan.speech_prefix_p1 = self._prefix_data_p1.cop()
+		self.hrt_titan.speech_prefix_p2 = "n"
+		self.hrt_titan.speech_prefix_count = 4
+	end
+	if self:get_ai_group_type() == "zombie" then
 		self.hrt_titan_heavy.custom_voicework = "silent"
 	else
-		self.hrt_titan_heavy.custom_voicework = "heavygunner"
+		self.hrt_titan_heavy.custom_voicework = nil
 	end
 	table.insert(self._enemy_list, "hrt_titan_heavy")
 
