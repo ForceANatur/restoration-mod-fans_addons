@@ -8,9 +8,6 @@
           <object name="c_convex_2" collision_type="convex" mass="2" padding="-2.5"/>
        </body>
   </bodies>
-  <effects>
-    <effect_spawner name="flashlight" object="e_glare" effect="effects/vanilla/flares/sniper_glare" enabled="false" />
-  </effects>
   <graphics>
     <graphic_group name="lod_group" enabled="true" culling_object="bounding_box">
       <lod_object name="weapon_lod">

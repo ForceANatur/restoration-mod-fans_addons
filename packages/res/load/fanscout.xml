@@ -1669,6 +1669,18 @@
 
 	<df_nm_il			path="units/pd2_mod_cruel/characters/ene_deep_security_3/head"/>
 	<df_nm				path="units/pd2_mod_cruel/characters/ene_deep_security_3/body"/>
+
+	<!--Regular Taser-->
+	<object				path="units/pd2_mod_cruel/characters/ene_deep_security_3/ene_tazer_1"/>
+	<cooked_physics		path="units/pd2_mod_cruel/characters/ene_deep_security_3/ene_tazer_1"/>
+	<model				path="units/pd2_mod_cruel/characters/ene_deep_security_3/ene_tazer_1"/>
+	<unit				path="units/pd2_mod_cruel/characters/ene_deep_security_3/ene_tazer_1" load="true"/>
+	<material_config	path="units/pd2_mod_cruel/characters/ene_deep_security_3/ene_tazer_1"/>
+	<material_config	path="units/pd2_mod_cruel/characters/ene_deep_security_3/ene_tazer_1_contour" />
+	<unit				path="units/pd2_mod_cruel/characters/ene_deep_security_3/ene_tazer_1_husk" load="true"/>
+
+	<df_nm_il			path="units/pd2_mod_cruel/characters/ene_deep_security_3/tazer_head"/>
+	<df_nm_il			path="units/pd2_mod_cruel/characters/ene_deep_security_3/tazer_body"/>
 	<!--CRUEL TRANCE END HERE-->
 
 	<!--WEAPONS GO HERE-->

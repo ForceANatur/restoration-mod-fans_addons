@@ -19253,6 +19253,10 @@ Hooks:PostHook(CharacterTweakData, "_create_table_structure", "remod_create_tabl
 	-- Raid WW2 M1912
 	table.insert(self.weap_ids, "m1912")
 	table.insert(self.weap_unit_names, Idstring("units/raid_ww2/weapons/wpn_npc_usa_m1912/wpn_npc_usa_m1912"))
+
+	-- Raid WW2 Kar92
+	table.insert(self.weap_ids, "kar98_npc")
+	table.insert(self.weap_unit_names, Idstring("units/raid_ww2/weapons/wpn_npc_ger_k98/wpn_npc_ger_k98"))
 end)
 
 function CharacterTweakData:_set_easy()
@@ -20674,15 +20678,15 @@ function CharacterTweakData.character_map(...)
 				"ene_titan_taser",
 				"ene_veteran_cop_1",
 				"ene_phalanx_1_assault",
-				"ene_gensec_sgt", --(❌)
-				"ene_heavymedic_1", --(❌)
-				"ene_marshal_marksman_1", --(❌)
-				"ene_marshal_shield_1", --(❌)
-				"ene_police_heavygunner", --(❌)
+				"ene_gensec_sgt",
+				"ene_heavymedic_1",
+				"ene_marshal_marksman_1",
+				"ene_marshal_shield_1",
+				"ene_police_heavygunner",
 				"ene_undead_titan", --(❌)
-				"ene_rpg_grunt", --(❌)
-				"ene_fbi_titan_heavy_1", --(❌)
-				"ene_wildcard" --(❌)
+				"ene_rpg_grunt",
+				"ene_fbi_titan_heavy_1",
+				"ene_wildcard"
 			}
 		}
 		
@@ -20806,7 +20810,8 @@ function CharacterTweakData.character_map(...)
 				"ene_city_swat_r870",
 				"ene_spook_1",
 				"ene_police_heavygunner",
-				"ene_deep_security_3"
+				"ene_deep_security_3",
+				"ene_tazer_1"
 			}
 		}
 
